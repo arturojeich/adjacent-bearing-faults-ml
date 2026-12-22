@@ -62,6 +62,26 @@ En total son 21 escenarios: 1 sin falla (a), 12 con falla en ambos rodamientos (
 4. **Evaluación:** precisión, recall, F1-score y área bajo la curva precisión-recall.
 5. **Interpretabilidad:** SHapley Additive exPlanations (SHAP).
 
+## Resultados
+ 
+Mejor modelo: **SVM con características en el dominio del tiempo**.
+ 
+| Métrica | Valor |
+|---|---|
+| Precisión | 99,47 % |
+| Recall | 99,47 % |
+| F1-score | 99,47 % |
+| Área bajo la curva precisión-recall | 99,48 % |
+
+### Matriz de confusión
+ 
+![Matriz de confusión del SVM con características de tiempo](docs/img/confusion_matrix.png)
+ 
+Matriz de confusión del SVM con características del dominio del tiempo sobre los 21 escenarios.
+Las filas corresponden a la clase real y las columnas a la clase predicha; la diagonal
+muestra los aciertos y los valores fuera de ella, las confusiones entre escenarios.
+
+
 ### Interpretabilidad (SHAP)
 
 ![Importancia media SHAP por clase para SVM con características de tiempo](docs/img/grouped_shap_stacked_bar.png)
