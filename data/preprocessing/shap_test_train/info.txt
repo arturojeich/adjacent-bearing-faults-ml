@@ -1,0 +1,4 @@
+En este directorio lo que hacemos es definir una muestra estratificada para 
+el background de una implementacion de shap.KernelExplainer.
+Usamos N muestras por clase para el shap_train_bkg (10, por defecto)
+y M muestras por clase para el shap_test (20, por defecto)

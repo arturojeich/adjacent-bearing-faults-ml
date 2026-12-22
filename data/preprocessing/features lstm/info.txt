@@ -1,0 +1,19 @@
+Transformamos el archivo de datos en bruto reducidos (y normalizados)
+a uno en el que tengamos secuencias de N valores estadisticos 
+sucesivos para cada intervalo de 2000 muestras extraidas. 
+
+De esta manera, podemos consumir con el lstm.
+
+Por ejemplo: para Mean y N = 10, se tienen las medias de los datos
+en intervalos de 200 en 200, en secuencia, y eso enviamos de entrada
+al LSTM (se haría lo mismo para cada una de las siguientes métricas).
+
+
+Los directorios:
+1. ./data: datos de prueba de 675 entradas
+2. ./data_original: datos completos en bruto, sin preprocesar.
+3. ./gen_data: datos generados luego de separar en secciones de 2000 muestras y extraer los features.
+4. ./split_data: datos separados en freq/time features.
+5. ./trans_data: guardamos las entradas reestructuradas en formato .npy.
+
+6. ./lstm_data: es el directorio que vamos a utilizar como entrada de datos del modelo lstm.
