@@ -62,7 +62,15 @@ En total son 21 escenarios: 1 sin falla (a), 12 con falla en ambos rodamientos (
 4. **Evaluación:** precisión, recall, F1-score y área bajo la curva precisión-recall.
 5. **Interpretabilidad:** SHapley Additive exPlanations (SHAP).
 
+### Interpretabilidad (SHAP)
 
+![Importancia media SHAP por clase para SVM con características de tiempo](docs/img/grouped_shap_stacked_bar.png)
+
+Las 38 características del dominio del tiempo ordenadas de mayor a menor, de 
+acuerdo a su influencia en el SVM.
+La longitud de cada barra es la suma de los valores SHAP absolutos medios,
+y cada color indica el aporte en una clase. El análisis completo está en el
+[libro de tesis](docs/Libro_Tesis_Arturo_Jara.pdf).
 
 
 ## Trabajando con datos
